@@ -1,0 +1,17 @@
+{
+  "name": "ced-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node --watch main.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2",
+    "node-html-parser": "^7.1.0",
+    "playwright": "^1.60.0"
+  }
+}
